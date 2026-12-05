@@ -1,0 +1,5 @@
+model,condition,precision,recall,f1_score
+Logistic Regression V1,normal,0.0,0.0,0.0
+Logistic Regression V1,high,0.8969072164948454,0.9886363636363636,0.9405405405405406
+Random Forest V2,normal,0.0,0.0,0.0
+Random Forest V2,high,0.8877551020408163,0.9886363636363636,0.9354838709677419
